@@ -182,9 +182,6 @@ I own an enterprise AI platform serving the entire organization — **25,000+ re
 ### Android Applications – Kotlin & Firebase
 - I develop native Android applications using **Kotlin**, backed by **Google Firebase** services — primarily **Firestore** for document-based data and **Realtime Database** for live synchronization
 
-### AI Projects – Google Agent Development Kit
-- I build various small AI-powered projects using **Google Agent Development Kit (ADK)**, experimenting with autonomous agents, tool-use patterns, and multi-agent orchestration
-
 ---
 
 ## Education
