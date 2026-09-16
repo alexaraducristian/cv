@@ -173,6 +173,10 @@ I own an enterprise AI platform serving the entire organization — **25,000+ re
 
 ## Personal & Side Projects
 
+### Edge AI & Robotics Integration
+- Assembled an UGV Rover ROS AI Robot and Jetson Orin Nano 4GB.
+- Testing and benchmarking distilled LLMs and YOLO vision models - Llama 3.2 (1B/3B), Qwen 2.5 (1.5B), Phi-3.5-Mini, and Gemma 2 (2B), optimized via 4-bit and FP16 formats to maximize inference speed within the constrained unified memory of the Jetson Orin Nano.
+
 ### SEO & SEM
 - I optimize personal websites for search engine visibility using advanced SEO techniques (technical SEO, structured data) and SEM campaigns (Google Ads).
 
@@ -207,3 +211,9 @@ I own an enterprise AI platform serving the entire organization — **25,000+ re
 - Presentation Skills
 - Negotiation Skills
 - Design Thinking  / Creative Thinking / Innovation Applied
+
+***
+<p align="center">
+  <small><em>This CV was generated and formatted using Gemini 1.5 Pro based on real data, and manually reviewed before publishing.</em></small>
+</p>
+
