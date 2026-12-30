@@ -43,7 +43,7 @@ My core focus areas include: **CI/CD automation, DevOps toolchains, DevMLOps pip
 ## Technical Skills
 
 ### AI/LLM Platform & GenAI Frameworks
-LiteLLM (enterprise AI/API Gateway) for unified access to LLMs across Google Vertex AI, AWS Bedrock, Azure AI Foundry. Feature catalog ("ready to use" for rapid implementation of new AI features). **LangChain** and **LangGraph** for building agentic AI workflows and multi-step reasoning chains. **LangFlow** integration for visual orchestration of AI pipelines. **RAG (Retrieval-Augmented Generation)** pipelines with vector stores for context-aware responses. **Model Context Protocol (MCP)** for standardized tool-use and agent-to-agent communication. Prompt engineering, prompt caching, per-user/department budget controls
+LiteLLM (enterprise AI/API Gateway) for unified access to LLMs across Google Vertex AI, AWS Bedrock, Azure AI Foundry. Feature catalog ("ready to use" for rapid implementation of new AI features). **LangChain** and **LangGraph** for building agentic AI workflows and multi-step reasoning chains. **RAG (Retrieval-Augmented Generation)** pipelines with vector stores for context-aware responses. **Model Context Protocol (MCP)** for standardized tool-use and agent-to-agent communication. Prompt engineering, prompt caching, per-user/department budget controls
 
 ### CI/CD & Automation
 Jenkins (pipelines-as-code, shared libraries, multi-branch), GitHub Actions, automated build/test/deploy workflows, artifact management, release gating
@@ -85,9 +85,7 @@ I own an enterprise AI platform serving the entire organization — **25,000+ re
 
 #### GenAI & Agentic AI
 - I coordinate the development of **Agentic AI systems** using **LangChain** for LLM orchestration and **LangGraph** for stateful multi-step agent workflows
-- I integrated **LangFlow** as a visual development environment for rapid prototyping and deployment of AI pipelines
-- I designed and operate **RAG (Retrieval-Augmented Generation) pipelines** connecting enterprise knowledge bases to LLMs for context-aware responses
-- I implement **Model Context Protocol (MCP)** for standardized tool integration, enabling AI agents to interact with internal systems and external APIs
+- As **Product Owner for RAG and MCP**, I oversee **RAG (Retrieval-Augmented Generation) pipelines** connecting enterprise knowledge bases to LLMs for context-aware responses and **Model Context Protocol (MCP)** integration for standardized tool use
 - I lead the transition from basic prompt engineering to autonomous multi-agent architectures capable of complex reasoning and task decomposition
 
 #### Security & Compliance
@@ -172,10 +170,6 @@ I own an enterprise AI platform serving the entire organization — **25,000+ re
 ---
 
 ## Personal & Side Projects
-
-### Edge AI & Robotics Integration
-- Assembled an UGV Rover ROS AI Robot and Jetson Orin Nano 4GB.
-- Testing and benchmarking distilled LLMs and YOLO vision models - Llama 3.2 (1B/3B), Qwen 2.5 (1.5B), Phi-3.5-Mini, and Gemma 2 (2B), optimized via 4-bit and FP16 formats to maximize inference speed within the constrained unified memory of the Jetson Orin Nano.
 
 ### SEO & SEM
 - I optimize personal websites for search engine visibility using advanced SEO techniques (technical SEO, structured data) and SEM campaigns (Google Ads).
