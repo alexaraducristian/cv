@@ -85,7 +85,7 @@ I own an enterprise AI platform serving the entire organization — **25,000+ re
 
 #### GenAI & Agentic AI
 - I coordinate the development of **Agentic AI systems** using **LangChain** for LLM orchestration and **LangGraph** for stateful multi-step agent workflows
-- As **Product Owner for RAG and MCP**, I oversee **RAG (Retrieval-Augmented Generation) pipelines** connecting enterprise knowledge bases to LLMs for context-aware responses and **Model Context Protocol (MCP)** integration for standardized tool use
+- As **Product Owner for RAG and MCP**, I oversee the **infrastructure and delivery** of **RAG (Retrieval-Augmented Generation) pipelines** connecting enterprise knowledge bases to LLMs for context-aware responses and **Model Context Protocol (MCP)** integrations for standardized tool use
 - I lead the transition from basic prompt engineering to autonomous multi-agent architectures capable of complex reasoning and task decomposition
 
 #### Security & Compliance
